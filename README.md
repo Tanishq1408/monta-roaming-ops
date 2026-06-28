@@ -4,8 +4,8 @@ A full-stack operations dashboard for managing EV charging roaming
 networks — built to mirror the internal tooling used by roaming 
 operations teams at EV charging platforms.
 
-**Live demo:** [your-app.streamlit.app](https://your-app.streamlit.app)
-
+**Live demo:** 
+https://roaming-ops-tanishq.streamlit.app/
 ---
 
 ## The Problem
