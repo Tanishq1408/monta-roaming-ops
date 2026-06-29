@@ -3,10 +3,10 @@ import pandas as pd
 from data.partners import partners
 from lib.validate_cdr import validate_cdr, SAMPLE_VALID, SAMPLE_INVALID
 
-st.set_page_config(page_title="Monta Roaming Ops", page_icon="⚡", layout="wide")
+st.set_page_config(page_title="EV Roaming Ops", page_icon="⚡", layout="wide")
 
 # ── Header ────────────────────────────────────────────────────────
-st.markdown("## ⚡ Monta — Roaming Operations Toolkit")
+st.markdown("## ⚡ EV — Roaming Operations Toolkit")
 
 active  = sum(1 for p in partners if p["status"] == "active")
 errors  = sum(1 for p in partners if p["status"] == "error")
